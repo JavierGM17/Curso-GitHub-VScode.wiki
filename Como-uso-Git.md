@@ -1,9 +1,9 @@
-##Instalación
+## Instalación
 
-##Configuracion
+## Configuracion
 
-##Uso
+## Uso
 
-##Mi flujo de trabajo
+## Mi flujo de trabajo
 
-##Un problema que tuve
+## Un problema que tuve
